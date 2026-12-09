@@ -6,7 +6,7 @@ const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0
 const parse = (v) => { const [y, m, d] = v.split('-').map(Number); return new Date(y, m - 1, d) }
 const startOfToday = () => { const t = new Date(); t.setHours(0, 0, 0, 0); return t }
 
-const Label = ({ children }) => <span className="eyebrow block !text-muted">{children}</span>
+const Label = ({ children }) => <span className="eyebrow block !text-stone">{children}</span>
 const cell = 'p-6 border-b lg:border-b-0 lg:border-r hair block'
 
 export default function BookingBar({ room, onRoomChange, flashKey, onSubmit }) {
@@ -42,7 +42,7 @@ export default function BookingBar({ room, onRoomChange, flashKey, onSubmit }) {
   }
 
   return (
-    <section id="reserve" className="py-[72px] lg:py-[120px] px-6 lg:px-10 bg-surface2">
+    <section id="reserve" className="py-[72px] lg:py-[120px] px-6 lg:px-10 bg-linen">
       <div className="max-w-[1100px] mx-auto text-center">
         <p className="eyebrow">Reservations</p>
         <h2 className="mt-5" style={{ fontSize: 'clamp(34px,5vw,60px)' }}>Begin your stay.</h2>
@@ -70,7 +70,7 @@ export default function BookingBar({ room, onRoomChange, flashKey, onSubmit }) {
           </label>
           <button type="submit" className="btn-solid !py-0 min-h-[84px] sm:col-span-2 lg:col-span-1">Check availability</button>
           {error && (
-            <p role="alert" className="sm:col-span-2 lg:col-span-5 px-6 py-3 border-t hair text-[13px] tracking-[.06em] text-[#E7A58B]">{error}</p>
+            <p role="alert" className="sm:col-span-2 lg:col-span-5 px-6 py-3 border-t hair text-[13px] tracking-[.06em] text-[#A33A1F]">{error}</p>
           )}
         </form>
       </div>

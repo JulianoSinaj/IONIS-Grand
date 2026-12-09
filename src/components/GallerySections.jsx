@@ -25,7 +25,7 @@ function Arrival() {
           <div>
             <p className="eyebrow">01 — Arrival</p>
             <h2 className="mt-5 leading-[1.05]" style={{ fontSize: 'clamp(34px,5vw,64px)' }}>Stone, timber,<br />and a warm welcome.</h2>
-            <p className="mt-6 max-w-md text-[16.5px] leading-[1.8] text-muted">
+            <p className="mt-6 max-w-md text-[16.5px] leading-[1.8] text-stone">
               Arrive along a curved promenade of inlaid stone, beneath a canopy of dark steel and walnut. Inside, a double-height lobby of veined marble and fluted wood waits in soft light.
             </p>
           </div>
@@ -42,14 +42,14 @@ function Arrival() {
 
 function Pool() {
   return (
-    <section id="pool" className="py-[72px] lg:py-[140px] px-6 lg:px-10 bg-surface">
+    <section id="pool" className="py-[72px] lg:py-[140px] px-6 lg:px-10 bg-linen">
       <div className="max-w-page mx-auto">
         <div className="grid lg:grid-cols-12 gap-8 items-end mb-14 lg:mb-20">
           <div className="lg:col-span-7">
             <p className="eyebrow">02 — Pool &amp; Cabanas</p>
             <h2 className="mt-5 leading-[1.05]" style={{ fontSize: 'clamp(34px,5vw,64px)' }}>From the first swim<br />to the last toast.</h2>
           </div>
-          <p className="lg:col-span-5 text-[16.5px] leading-[1.8] text-muted">
+          <p className="lg:col-span-5 text-[16.5px] leading-[1.8] text-stone">
             A rooftop pool above the marina, with draped cabanas, a candlelit bar and long views across the yachts. By day, quiet and bright. By night, glowing turquoise.
           </p>
         </div>
@@ -67,7 +67,7 @@ function Promenade() {
     <section id="promenade" className="py-[72px] lg:py-[140px] px-6 lg:px-10">
       <div className="max-w-page mx-auto">
         <div className="grid lg:grid-cols-12 gap-8 items-end mb-14 lg:mb-20">
-          <p className="lg:col-span-5 lg:order-1 order-2 text-[16.5px] leading-[1.8] text-muted">
+          <p className="lg:col-span-5 lg:order-1 order-2 text-[16.5px] leading-[1.8] text-stone">
             Step out onto a private promenade that runs the length of the bay: a running track, courts, shaded gardens and a pale crescent of beach, always a few steps from your door.
           </p>
           <div className="lg:col-span-7 lg:order-2 order-1 lg:text-right">

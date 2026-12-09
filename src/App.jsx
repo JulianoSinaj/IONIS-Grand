@@ -7,6 +7,7 @@ import SuitesSection from './components/SuitesSection.jsx'
 import BookingBar from './components/BookingBar.jsx'
 import ConfirmationModal from './components/ConfirmationModal.jsx'
 import Footer from './components/Footer.jsx'
+import MobileBottomBar from './components/MobileBottomBar.jsx'
 import { ROOMS } from './data/rooms.js'
 
 export default function App() {
@@ -22,14 +23,16 @@ export default function App() {
   }
 
   return (
-    <div className="relative w-full overflow-x-hidden">
+    <div className="relative w-full">
       <Navbar />
       <HeroVideo />
       <IntroStatement />
-      <GallerySections />
-      <SuitesSection selectedRoom={room} onSelect={selectSuite} />
-      <BookingBar room={room} onRoomChange={setRoom} flashKey={flashKey} onSubmit={setBooking} />
+      {/* Anchor wrappers for the new nav. The sections inside are placeholders until Steps 3–5 replace them. */}
+      <div id="lifestyle"><GallerySections /></div>
+      <div id="residences"><SuitesSection selectedRoom={room} onSelect={selectSuite} /></div>
+      <div id="investment"><BookingBar room={room} onRoomChange={setRoom} flashKey={flashKey} onSubmit={setBooking} /></div>
       <Footer />
+      <MobileBottomBar />
       <ConfirmationModal booking={booking} onClose={closeModal} />
     </div>
   )
